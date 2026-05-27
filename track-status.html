@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Track Status | Bluebook Junction Nepal — Check Your Bluebook Renewal
+      Status
+    </title>
+    <meta
+      name="description"
+      content="Track your Bluebook renewal status with Bluebook Junction Nepal. Send your details via WhatsApp and our team will update you on your renewal progress."
+    />
+    <meta
+      name="keywords"
+      content="track bluebook renewal status Nepal, check bluebook status Nepal, bluebook junction status update"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230D1B3E'/><text y='24' x='5' font-size='20'>📋</text></svg>"
+    />
+    <style>
+      .status-hero-card {
+        background: linear-gradient(
+          135deg,
+          var(--navy) 0%,
+          var(--navy-mid) 100%
+        );
+        border-radius: var(--radius-xl);
+        padding: 60px 48px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        margin-bottom: 60px;
+      }
+      .status-hero-card::before {
+        content: "";
+        position: absolute;
+        top: -60px;
+        right: -60px;
+        width: 280px;
+        height: 280px;
+        border-radius: 50%;
+        background: rgba(201, 168, 76, 0.07);
+      }
+      .status-hero-card::after {
+        content: "";
+        position: absolute;
+        bottom: -40px;
+        left: -40px;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        background: rgba(201, 168, 76, 0.05);
+      }
+      .status-hero-card > * {
+        position: relative;
+        z-index: 1;
+      }
+      .wa-big-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        background: var(--wa-green);
+        color: var(--white);
+        font-family: var(--font-body);
+        font-size: 1.1rem;
+        font-weight: 700;
+        padding: 20px 44px;
+        border-radius: 50px;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        transition: var(--transition);
+        box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4);
+        letter-spacing: 0.01em;
+      }
+      .wa-big-btn:hover {
+        background: #1ebe5b;
+        transform: translateY(-3px);
+        box-shadow: 0 14px 40px rgba(37, 211, 102, 0.5);
+      }
+      .info-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: rgba(201, 168, 76, 0.15);
+        border: 1px solid rgba(201, 168, 76, 0.3);
+        color: var(--gold-light);
+        font-size: 0.82rem;
+        font-weight: 600;
+        padding: 6px 16px;
+        border-radius: 50px;
+        margin-bottom: 20px;
+      }
+      .message-template {
+        background: var(--grey-light);
+        border: 1px dashed var(--grey-mid);
+        border-radius: var(--radius-md);
+        padding: 24px;
+        font-family: monospace;
+        font-size: 0.9rem;
+        color: var(--text-dark);
+        line-height: 1.8;
+        position: relative;
+      }
+      .copy-btn {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        background: var(--navy);
+        color: var(--white);
+        border: none;
+        border-radius: var(--radius-sm);
+        padding: 6px 14px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: var(--font-body);
+        transition: var(--transition);
+      }
+      .copy-btn:hover {
+        background: var(--gold);
+        color: var(--navy-dark);
+      }
+      .status-stages {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+      }
+      @media (max-width: 800px) {
+        .status-stages {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .status-hero-card {
+          padding: 40px 24px;
+        }
+      }
+      @media (max-width: 500px) {
+        .status-stages {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="site-header solid">
+      <div class="container">
+        <div class="header-inner">
+          <a href="index.html" class="logo"
+            ><div class="logo-icon">BJ</div>
+            <div class="logo-text">
+              <span class="logo-name">Bluebook Junction</span
+              ><span class="logo-tagline"
+                >Nepal · Vehicle Document Service</span
+              >
+            </div></a
+          >
+          <nav class="nav-links">
+            <a href="index.html">Home</a><a href="about.html">About</a
+            ><a href="services.html">Services</a
+            ><a href="process.html">Process</a><a href="pricing.html">Pricing</a
+            ><a href="faq.html">FAQ</a><a href="blog.html">Blog</a
+            ><a href="contact.html">Contact</a>
+          </nav>
+          <div class="nav-cta">
+            <a
+              href="https://wa.me/9779800000000"
+              target="_blank"
+              class="btn btn-wa btn-sm"
+              >💬 WhatsApp Us</a
+            ><a href="contact.html" class="btn btn-primary btn-sm"
+              >Contact Us</a
+            >
+          </div>
+          <button class="hamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <nav class="mobile-menu">
+      <a href="index.html">🏠 Home</a><a href="about.html">ℹ️ About</a
+      ><a href="services.html">🛠️ Services</a
+      ><a href="process.html">📋 Process</a><a href="pricing.html">💰 Pricing</a
+      ><a href="faq.html">❓ FAQ</a><a href="blog.html">📝 Blog</a
+      ><a href="contact.html">📞 Contact</a
+      ><a href="track-status.html">🔍 Track Status</a>
+      <div class="mobile-menu-cta">
+        <a
+          href="https://wa.me/9779800000000"
+          target="_blank"
+          class="btn btn-wa btn-sm"
+          >WhatsApp Us</a
+        ><a href="contact.html" class="btn btn-primary btn-sm">Contact Us</a>
+      </div>
+    </nav>
+
+    <section class="page-hero">
+      <div class="container">
+        <div class="page-hero-content">
+          <nav class="breadcrumb">
+            <a href="index.html">Home</a><span>›</span><span>Track Status</span>
+          </nav>
+          <span class="section-tag light">Renewal Progress</span>
+          <h1>Track Your Bluebook Renewal Status</h1>
+          <p>
+            Check where your renewal is at — quickly and easily through
+            WhatsApp.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-grey">
+      <div class="container-sm">
+        <!-- Main CTA Card -->
+        <div class="status-hero-card reveal">
+          <div class="info-pill">
+            <span
+              style="
+                width: 7px;
+                height: 7px;
+                background: var(--gold);
+                border-radius: 50%;
+                display: inline-block;
+              "
+            ></span>
+            WhatsApp Status Check — Fast & Easy
+          </div>
+          <div style="font-size: 4rem; margin-bottom: 16px">🔍</div>
+          <h2 style="color: var(--white); margin-bottom: 16px">
+            Check Your Renewal Status on WhatsApp
+          </h2>
+          <p
+            style="
+              color: rgba(255, 255, 255, 0.75);
+              max-width: 520px;
+              margin: 0 auto 32px;
+              font-size: 1.05rem;
+              line-height: 1.7;
+            "
+          >
+            To check the status of your Bluebook renewal, simply send us a
+            WhatsApp message with your name, phone number, and vehicle details.
+            Our team will reply with a prompt update on your renewal progress.
+          </p>
+          <a
+            href="https://wa.me/9779800000000?text=Hello!%20I%20want%20to%20check%20my%20Bluebook%20renewal%20status.%0A%0AName%3A%20%0APhone%3A%20%0AVehicle%20Type%3A%20%0AVehicle%20Number%3A%20"
+            target="_blank"
+            rel="noopener"
+            class="wa-big-btn"
+          >
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="white">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+              />
+              <path
+                d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.857L0 24l6.335-1.508A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.191-1.349l-.371-.214-3.761.896.949-3.658-.234-.382A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"
+              />
+            </svg>
+            Check Status on WhatsApp
+          </a>
+        </div>
+
+        <!-- What to include in message -->
+        <div class="section-header text-center reveal">
+          <span class="section-tag">For Quick Response</span>
+          <h2>What to Include in Your WhatsApp Message</h2>
+          <div class="divider-gold"></div>
+          <p>
+            Include the following details in your message so our team can
+            identify your renewal quickly.
+          </p>
+        </div>
+
+        <div class="track-steps reveal">
+          <div class="track-step">
+            <div class="track-step-num">1</div>
+            <h4>Your Full Name</h4>
+            <p>
+              The name used when you first contacted us or submitted your
+              vehicle details.
+            </p>
+          </div>
+          <div class="track-step">
+            <div class="track-step-num">2</div>
+            <h4>Phone Number</h4>
+            <p>
+              The phone number you used when contacting Bluebook Junction for
+              this service.
+            </p>
+          </div>
+          <div class="track-step">
+            <div class="track-step-num">3</div>
+            <h4>Vehicle Details</h4>
+            <p>
+              Your vehicle type (bike, car, etc.) and vehicle registration
+              number if available.
+            </p>
+          </div>
+        </div>
+
+        <!-- Message Template -->
+        <div style="margin-top: 48px" class="reveal">
+          <h3 style="margin-bottom: 16px; text-align: center">
+            💬 Sample WhatsApp Message
+          </h3>
+          <p
+            style="
+              text-align: center;
+              color: var(--grey-text);
+              font-size: 0.9rem;
+              margin-bottom: 20px;
+            "
+          >
+            Copy the template below and fill in your details before sending.
+          </p>
+          <div class="message-template">
+            <button class="copy-btn" onclick="copyTemplate()">📋 Copy</button>
+            Hello Bluebook Junction!<br /><br />
+            I would like to check the status of my Bluebook renewal.<br /><br />
+            Name: [Your Full Name]<br />
+            Phone: [Your Phone Number]<br />
+            Vehicle Type: [Bike / Car / Scooter / Jeep / Other]<br />
+            Vehicle Number: [e.g. Ba 1 Cha 1234]<br />
+            Reference / Date of Contact: [If available]<br /><br />
+            Please let me know the current status of my renewal. Thank you!
+          </div>
+          <p
+            style="
+              font-size: 0.8rem;
+              color: var(--grey-text);
+              margin-top: 10px;
+              text-align: center;
+            "
+          >
+            You can also just send a free-form message — our team will help you
+            either way.
+          </p>
+        </div>
+
+        <!-- Renewal Stages -->
+        <div style="margin-top: 60px" class="reveal">
+          <div class="section-header text-center">
+            <span class="section-tag">Renewal Progress</span>
+            <h2>Typical Renewal Stages</h2>
+            <div class="divider-gold"></div>
+            <p>
+              Here's a general overview of the stages your renewal may go
+              through.
+            </p>
+          </div>
+          <div class="status-stages">
+            <div
+              style="
+                background: var(--white);
+                border: 1px solid var(--grey-mid);
+                border-radius: var(--radius-md);
+                padding: 24px;
+                text-align: center;
+                transition: var(--transition);
+              "
+            >
+              <div style="font-size: 2rem; margin-bottom: 12px">📬</div>
+              <h4 style="font-size: 0.95rem; margin-bottom: 8px">Received</h4>
+              <p style="font-size: 0.82rem; color: var(--grey-text); margin: 0">
+                Your details have been received and we've started reviewing your
+                requirements.
+              </p>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border: 1px solid var(--grey-mid);
+                border-radius: var(--radius-md);
+                padding: 24px;
+                text-align: center;
+                transition: var(--transition);
+              "
+            >
+              <div style="font-size: 2rem; margin-bottom: 12px">🔍</div>
+              <h4 style="font-size: 0.95rem; margin-bottom: 8px">In Review</h4>
+              <p style="font-size: 0.82rem; color: var(--grey-text); margin: 0">
+                We're checking your tax status, fines, insurance, and document
+                requirements.
+              </p>
+            </div>
+            <div
+              style="
+                background: var(--white);
+                border: 1px solid var(--grey-mid);
+                border-radius: var(--radius-md);
+                padding: 24px;
+                text-align: center;
+                transition: var(--transition);
+              "
+            >
+              <div style="font-size: 2rem; margin-bottom: 12px">⚙️</div>
+              <h4 style="font-size: 0.95rem; margin-bottom: 8px">Processing</h4>
+              <p style="font-size: 0.82rem; color: var(--grey-text); margin: 0">
+                Your renewal is being processed at the relevant government
+                office.
+              </p>
+            </div>
+            <div
+              style="
+                background: var(--gold-pale);
+                border: 1px solid rgba(201, 168, 76, 0.4);
+                border-radius: var(--radius-md);
+                padding: 24px;
+                text-align: center;
+              "
+            >
+              <div style="font-size: 2rem; margin-bottom: 12px">✅</div>
+              <h4
+                style="
+                  font-size: 0.95rem;
+                  margin-bottom: 8px;
+                  color: var(--navy);
+                "
+              >
+                Completed
+              </h4>
+              <p style="font-size: 0.82rem; color: var(--grey-text); margin: 0">
+                Your Bluebook renewal is complete and ready to be returned to
+                you.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="notice-box" style="margin-top: 40px" class="reveal">
+          <strong>⏱️ Response Time:</strong> Our team aims to reply to all
+          WhatsApp status enquiries within business hours. Messages received
+          outside of business hours will be answered the next business day. If
+          your renewal is urgent, please call us directly.
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-inner">
+          <h2>Need Help Right Now?</h2>
+          <p>
+            Our team is ready to answer your questions and help you with
+            Bluebook renewal.
+          </p>
+          <div class="cta-buttons">
+            <a
+              href="https://wa.me/9779800000000?text=Hello!%20I%20want%20to%20check%20my%20Bluebook%20renewal%20status."
+              target="_blank"
+              class="btn btn-wa btn-lg"
+              >💬 Check Status on WhatsApp</a
+            >
+            <a href="contact.html" class="btn btn-outline-white btn-lg"
+              >📞 Contact Us</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a href="index.html" class="logo"
+              ><div class="logo-icon">BJ</div>
+              <div class="logo-text">
+                <span class="logo-name">Bluebook Junction</span
+                ><span class="logo-tagline"
+                  >Vehicle Document Service · Nepal</span
+                >
+              </div></a
+            >
+            <p class="footer-desc">
+              Helping Nepal vehicle owners with Bluebook renewal, tax,
+              insurance, and document support.
+            </p>
+            <div class="footer-social">
+              <a
+                href="https://www.instagram.com/bluebookjunction.np"
+                target="_blank"
+                class="social-btn"
+                >📸</a
+              ><a
+                href="https://wa.me/9779800000000"
+                target="_blank"
+                class="social-btn"
+                >💬</a
+              >
+            </div>
+            <div class="footer-disclaimer" style="margin-top: 16px">
+              Bluebook Junction is an independent service assistance provider.
+              We are not a government office.
+            </div>
+          </div>
+          <div class="footer-col">
+            <h5>Pages</h5>
+            <ul class="footer-links">
+              <li><a href="index.html">→ Home</a></li>
+              <li><a href="about.html">→ About</a></li>
+              <li><a href="services.html">→ Services</a></li>
+              <li><a href="process.html">→ Process</a></li>
+              <li><a href="faq.html">→ FAQ</a></li>
+              <li><a href="contact.html">→ Contact</a></li>
+              <li><a href="track-status.html">→ Track Status</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Services</h5>
+            <ul class="footer-links">
+              <li><a href="services.html#bluebook">→ Bluebook Renewal</a></li>
+              <li><a href="services.html#tax">→ Vehicle Tax</a></li>
+              <li><a href="services.html#insurance">→ Insurance</a></li>
+              <li><a href="services.html#fines">→ Fine Checking</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <div class="footer-contact-item">
+              <span class="icon">📞</span
+              ><span><a href="tel:+9779800000000">+977 98-00000000</a></span>
+            </div>
+            <div class="footer-contact-item">
+              <span class="icon">💬</span
+              ><span
+                ><a href="https://wa.me/9779800000000" target="_blank"
+                  >WhatsApp</a
+                ></span
+              >
+            </div>
+            <div class="footer-contact-item">
+              <span class="icon">📍</span><span>Kathmandu, Nepal</span>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 Bluebook Junction Nepal. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <a
+      href="https://wa.me/9779800000000"
+      target="_blank"
+      class="float-wa"
+      aria-label="WhatsApp"
+    >
+      <span class="float-wa-tooltip">WhatsApp Us</span>
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"
+        />
+        <path
+          d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.857L0 24l6.335-1.508A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.655-.49-5.191-1.349l-.371-.214-3.761.896.949-3.658-.234-.382A9.944 9.944 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"
+        />
+      </svg>
+    </a>
+
+    <script>
+      function copyTemplate() {
+        const tmpl = `Hello Bluebook Junction!\n\nI would like to check the status of my Bluebook renewal.\n\nName: [Your Full Name]\nPhone: [Your Phone Number]\nVehicle Type: [Bike / Car / Scooter / Jeep / Other]\nVehicle Number: [e.g. Ba 1 Cha 1234]\nReference / Date of Contact: [If available]\n\nPlease let me know the current status of my renewal. Thank you!`;
+        navigator.clipboard.writeText(tmpl).then(() => {
+          const btn = document.querySelector(".copy-btn");
+          btn.textContent = "✅ Copied!";
+          setTimeout(() => (btn.textContent = "📋 Copy"), 2500);
+        });
+      }
+    </script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
